@@ -1,7 +1,5 @@
 {
-  "itemGroup.wastedlands": "Example Mod Tab",
-  "block.wastedlands.example_block": "Example Block",
-  "item.wastedlands.example_item": "Example Item",
+  "itemGroup.wastedlands": "Wasted Lands",
 
   "wastedlands.configuration.title": "Wasted Lands Configs",
   "wastedlands.configuration.section.wastedlands.common.toml": "Wasted Lands Configs",
@@ -9,5 +7,12 @@
   "wastedlands.configuration.items": "Item List",
   "wastedlands.configuration.logDirtBlock": "Log Dirt Block",
   "wastedlands.configuration.magicNumberIntroduction": "Magic Number Text",
-  "wastedlands.configuration.magicNumber": "Magic Number"
+  "wastedlands.configuration.magicNumber": "Magic Number",
+
+
+  "item.wastedlands.wasted_shard": "Wasted Shard",
+  "item.wastedlands.wasted_crystal": "Wasted Crystal",
+  "item.wastedlands.wasted_orb": "Wasted Orb",
+
+  "creativetab.wastedlands.wastedlands": "Wasted Lands"
 }

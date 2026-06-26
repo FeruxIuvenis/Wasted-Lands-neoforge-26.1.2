@@ -1,5 +1,9 @@
 package com.feruxiuvenis.wastedlands;
 
+import com.feruxiuvenis.wastedlands.block.ModBlocks;
+import com.feruxiuvenis.wastedlands.creativetab.ModCreativeTab;
+import com.feruxiuvenis.wastedlands.item.ModItems;
+import net.minecraft.world.item.CreativeModeTabs;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -24,6 +28,10 @@ public class WastedLands {
         // Register the commonSetup method for modloading
         modEventBus.addListener(this::commonSetup);
 
+        ModItems.register(modEventBus);
+        ModBlocks.register(modEventBus);
+        ModCreativeTab.register(modEventBus);
+
         NeoForge.EVENT_BUS.register(this);
         modEventBus.addListener(this::addCreative);
         modContainer.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
@@ -34,7 +42,10 @@ public class WastedLands {
     }
 
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
-
+        if(event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
+            event.accept(ModItems.WastedShard);
+            event.accept(ModItems.WastedCrystal);
+        }
     }
 
     @SubscribeEvent

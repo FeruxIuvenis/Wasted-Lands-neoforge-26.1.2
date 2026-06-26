@@ -1,0 +1,13 @@
+{
+  "itemGroup.wastedlands": "Example Mod Tab",
+  "block.wastedlands.example_block": "Example Block",
+  "item.wastedlands.example_item": "Example Item",
+
+  "wastedlands.configuration.title": "Wasted Lands Configs",
+  "wastedlands.configuration.section.wastedlands.common.toml": "Wasted Lands Configs",
+  "wastedlands.configuration.section.wastedlands.common.toml.title": "Wasted Lands Configs",
+  "wastedlands.configuration.items": "Item List",
+  "wastedlands.configuration.logDirtBlock": "Log Dirt Block",
+  "wastedlands.configuration.magicNumberIntroduction": "Magic Number Text",
+  "wastedlands.configuration.magicNumber": "Magic Number"
+}

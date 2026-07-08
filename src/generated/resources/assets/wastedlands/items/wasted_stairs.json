@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "wastedlands:block/wasted_wood_block"
+    "model": "wastedlands:block/wasted_stairs"
   }
 }

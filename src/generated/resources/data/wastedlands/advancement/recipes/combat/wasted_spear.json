@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "wastedlands:wasted_spear"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_wasted_shard": {
+      "conditions": {
+        "items": [
+          {
+            "items": "wastedlands:wasted_shard"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_wasted_shard"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "wastedlands:wasted_spear"
+    ]
+  }
+}

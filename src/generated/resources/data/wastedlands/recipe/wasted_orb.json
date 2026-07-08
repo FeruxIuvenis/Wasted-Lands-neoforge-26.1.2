@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "wastedlands",
+  "ingredients": [
+    "wastedlands:wasted_orb_soil_block"
+  ],
+  "result": {
+    "id": "wastedlands:wasted_orb"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "minecraft:wasted_shard_from_smelting_wasted_shard_soil_block"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_wasted_shard_soil_block": {
+      "conditions": {
+        "items": [
+          {
+            "items": "wastedlands:wasted_shard_soil_block"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_wasted_shard_soil_block"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "minecraft:wasted_shard_from_smelting_wasted_shard_soil_block"
+    ]
+  }
+}

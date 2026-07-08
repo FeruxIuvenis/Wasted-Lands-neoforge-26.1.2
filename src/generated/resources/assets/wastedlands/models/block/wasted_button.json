@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button",
+  "textures": {
+    "texture": "wastedlands:block/wasted_brick_block"
+  }
+}

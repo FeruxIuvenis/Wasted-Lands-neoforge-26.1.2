@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_bottom_left_open",
+  "textures": {
+    "bottom": "wastedlands:block/wasted_door_bottom",
+    "top": "wastedlands:block/wasted_door_top"
+  }
+}

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "wastedlands:block/wasted_wood_block"
+    "all": "wastedlands:block/wasted_shard_soil_block"
   }
 }

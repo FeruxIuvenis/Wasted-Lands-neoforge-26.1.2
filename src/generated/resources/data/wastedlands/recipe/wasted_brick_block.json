@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "wastedlands",
+  "key": {
+    "a": "wastedlands:wasted_soil_block"
+  },
+  "pattern": [
+    "aaa",
+    "aaa",
+    "aaa"
+  ],
+  "result": {
+    "count": 9,
+    "id": "wastedlands:wasted_brick_block"
+  }
+}

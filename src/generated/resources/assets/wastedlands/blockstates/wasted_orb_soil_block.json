@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "wastedlands:block/wasted_orb_soil_block"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:stone_button",
+    "wastedlands:wasted_shard"
+  ],
+  "result": {
+    "id": "wastedlands:wasted_button"
+  }
+}

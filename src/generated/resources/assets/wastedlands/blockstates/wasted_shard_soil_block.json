@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "wastedlands:block/wasted_shard_soil_block"
+    }
+  }
+}

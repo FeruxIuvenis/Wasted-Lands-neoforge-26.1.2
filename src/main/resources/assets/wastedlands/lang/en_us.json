@@ -1,6 +1,8 @@
 {
   "itemGroup.wastedlands": "Wasted Lands",
 
+  "item.wastedlands.wasted_shard_detector.no_valuables": "No Wasted Shards Nearby",
+
   "wastedlands.configuration.title": "Wasted Lands Configs",
   "wastedlands.configuration.section.wastedlands.common.toml": "Wasted Lands Configs",
   "wastedlands.configuration.section.wastedlands.common.toml.title": "Wasted Lands Configs",
@@ -14,5 +16,5 @@
   "item.wastedlands.wasted_crystal": "Wasted Crystal",
   "item.wastedlands.wasted_orb": "Wasted Orb",
 
-  "creativetab.wastedlands.wastedlands": "Wasted Lands"
+  "creativetab.wastedlands.wastedlands": "Wasted Lands",
 }

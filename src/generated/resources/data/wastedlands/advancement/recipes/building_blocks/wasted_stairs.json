@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "wastedlands:wasted_stairs"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_wasted_brick_block": {
+      "conditions": {
+        "items": [
+          {
+            "items": "wastedlands:wasted_brick_block"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_wasted_brick_block"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "wastedlands:wasted_stairs"
+    ]
+  }
+}

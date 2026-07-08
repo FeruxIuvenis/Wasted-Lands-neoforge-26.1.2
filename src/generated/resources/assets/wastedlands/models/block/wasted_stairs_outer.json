@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "wastedlands:block/wasted_brick_block",
+    "side": "wastedlands:block/wasted_brick_block",
+    "top": "wastedlands:block/wasted_brick_block"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "wastedlands",
+  "key": {
+    "s": "wastedlands:wasted_shard",
+    "w": "wastedlands:wasted_orb"
+  },
+  "pattern": [
+    "  w",
+    " s ",
+    "s  "
+  ],
+  "result": {
+    "id": "wastedlands:wasted_spear"
+  }
+}

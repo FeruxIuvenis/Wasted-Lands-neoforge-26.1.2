@@ -1,0 +1,19 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "wastedlands:wasted"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "wastedlands:wasted"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "wastedlands:wasted"
+      }
+    ]
+  }
+}

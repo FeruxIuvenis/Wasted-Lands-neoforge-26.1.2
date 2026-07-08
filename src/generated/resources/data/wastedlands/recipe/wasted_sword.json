@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "wastedlands",
+  "key": {
+    "s": "minecraft:netherite_ingot",
+    "w": "wastedlands:wasted_shard"
+  },
+  "pattern": [
+    "www",
+    " s ",
+    " s "
+  ],
+  "result": {
+    "id": "wastedlands:wasted_sword"
+  }
+}

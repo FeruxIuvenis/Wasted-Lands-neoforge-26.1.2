@@ -3,6 +3,7 @@ package com.feruxiuvenis.wastedlands.creativetab;
 import com.feruxiuvenis.wastedlands.WastedLands;
 import com.feruxiuvenis.wastedlands.block.ModBlocks;
 import com.feruxiuvenis.wastedlands.item.ModItems;
+import com.feruxiuvenis.wastedlands.tool.ModTools;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
@@ -26,9 +27,36 @@ public class ModCreativeTab {
                         output.accept(ModItems.WastedShard);
                         output.accept(ModItems.WastedCrystal);
                         output.accept(ModItems.WastedOrb);
+
+
+                        output.accept(ModTools.WastedShardDetector);
+
+                        output.accept(ModTools.WastedSword);
+                        output.accept(ModTools.WastedAxe);
+                        output.accept(ModTools.WastedPickaxe);
+                        output.accept(ModTools.WastedShovel);
+                        output.accept(ModTools.WastedHoe);
+//                        output.accept(ModTools.WastedSpear);
+
+                        output.accept(ModItems.WastedHelmet);
+                        output.accept(ModItems.WastedChestplate);
+                        output.accept(ModItems.WastedLeggings);
+                        output.accept(ModItems.WastedBoots);
+
                         output.accept(ModBlocks.WastedBrickBlock);
                         output.accept(ModBlocks.WastedSoilBlock);
-                        output.accept(ModBlocks.WastedWoodBlock);
+                        output.accept(ModBlocks.WastedShardSoilBlock);
+                        output.accept(ModBlocks.WastedOrbSoilBlock);
+                        output.accept(ModBlocks.WastedWall);
+
+                        output.accept(ModBlocks.WastedSlabs);
+                        output.accept(ModBlocks.WastedStairs);
+
+                        output.accept(ModBlocks.WastedTrapdoor);
+                        output.accept(ModBlocks.WastedDoor);
+
+                        output.accept(ModBlocks.WastedPressurePlate);
+                        output.accept(ModBlocks.WastedButton);
                     }).build());
 
     public static void register(IEventBus eventBus) {

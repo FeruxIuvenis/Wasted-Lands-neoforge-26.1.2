@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "wastedlands:block/wasted_slabs"
+    },
+    "type=double": {
+      "model": "wastedlands:block/wasted_brick_block"
+    },
+    "type=top": {
+      "model": "wastedlands:block/wasted_slabs_top"
+    }
+  }
+}

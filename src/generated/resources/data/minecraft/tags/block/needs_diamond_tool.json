@@ -1,0 +1,14 @@
+{
+  "values": [
+    "wastedlands:wasted_brick_block",
+    "wastedlands:wasted_shard_soil_block",
+    "wastedlands:wasted_orb_soil_block",
+    "wastedlands:wasted_stairs",
+    "wastedlands:wasted_slabs",
+    "wastedlands:wasted_button",
+    "wastedlands:wasted_pressure_plate",
+    "wastedlands:wasted_wall",
+    "wastedlands:wasted_trapdoor",
+    "wastedlands:wasted_door"
+  ]
+}

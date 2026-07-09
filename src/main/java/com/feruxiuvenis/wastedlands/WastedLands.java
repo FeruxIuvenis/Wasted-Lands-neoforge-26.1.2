@@ -1,5 +1,6 @@
 package com.feruxiuvenis.wastedlands;
 
+import com.feruxiuvenis.wastedlands.biomes.ModBiomes;
 import com.feruxiuvenis.wastedlands.block.ModBlocks;
 import com.feruxiuvenis.wastedlands.creativetab.ModCreativeTab;
 import com.feruxiuvenis.wastedlands.effect.ModEffects;
@@ -34,6 +35,7 @@ public class WastedLands {
         ModCreativeTab.register(modEventBus);
         ModTools.register(modEventBus);
         ModEffects.register(modEventBus);
+        ModBiomes.register(MODID);
 
         NeoForge.EVENT_BUS.register(this);
         modEventBus.addListener(this::addCreative);

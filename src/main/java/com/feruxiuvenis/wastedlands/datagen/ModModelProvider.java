@@ -4,12 +4,23 @@ import com.feruxiuvenis.wastedlands.WastedLands;
 import com.feruxiuvenis.wastedlands.block.ModBlocks;
 import com.feruxiuvenis.wastedlands.item.ModItems;
 import com.feruxiuvenis.wastedlands.tool.ModTools;
-import com.feruxiuvenis.wastedlands.tool.armor.ModArmorMaterials;
+import com.feruxiuvenis.wastedlands.tool.armor.ModMaterials;
+import com.mojang.math.Transformation;
 import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelGenerators;
 import net.minecraft.client.data.models.ModelProvider;
+import net.minecraft.client.data.models.model.ModelLocationUtils;
 import net.minecraft.client.data.models.model.ModelTemplates;
+import net.minecraft.client.renderer.block.model.BlockStateModelWrapper;
+import net.minecraft.client.renderer.item.ClientItem;
+import net.minecraft.client.renderer.item.CuboidItemModelWrapper;
 import net.minecraft.data.PackOutput;
+import net.minecraft.world.item.ItemDisplayContext;
+import org.joml.Quaternionf;
+import org.joml.Vector3f;
+
+import java.util.List;
+import java.util.Optional;
 
 public class ModModelProvider extends ModelProvider {
     public ModModelProvider(PackOutput output) {
@@ -29,13 +40,15 @@ public class ModModelProvider extends ModelProvider {
         itemModels.generateFlatItem(ModTools.WastedPickaxe.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
         itemModels.generateFlatItem(ModTools.WastedShovel.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
         itemModels.generateFlatItem(ModTools.WastedHoe.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
-
         itemModels.generateSpear(ModTools.WastedSpear.get());
 
-        itemModels.generateTrimmableItem(ModItems.WastedHelmet.get(), ModArmorMaterials.WastedKey, ItemModelGenerators.TRIM_PREFIX_HELMET, false);
-        itemModels.generateTrimmableItem(ModItems.WastedChestplate.get(), ModArmorMaterials.WastedKey, ItemModelGenerators.TRIM_PREFIX_CHESTPLATE, false);
-        itemModels.generateTrimmableItem(ModItems.WastedLeggings.get(), ModArmorMaterials.WastedKey, ItemModelGenerators.TRIM_PREFIX_LEGGINGS, false);
-        itemModels.generateTrimmableItem(ModItems.WastedBoots.get(), ModArmorMaterials.WastedKey, ItemModelGenerators.TRIM_PREFIX_BOOTS, false);
+        // 1. Generate the standard model assets first
+        itemModels.generateFlatItem(ModTools.SloseriBrandSword.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
+
+        itemModels.generateTrimmableItem(ModItems.WastedHelmet.get(), ModMaterials.WastedKey, ItemModelGenerators.TRIM_PREFIX_HELMET, false);
+        itemModels.generateTrimmableItem(ModItems.WastedChestplate.get(), ModMaterials.WastedKey, ItemModelGenerators.TRIM_PREFIX_CHESTPLATE, false);
+        itemModels.generateTrimmableItem(ModItems.WastedLeggings.get(), ModMaterials.WastedKey, ItemModelGenerators.TRIM_PREFIX_LEGGINGS, false);
+        itemModels.generateTrimmableItem(ModItems.WastedBoots.get(), ModMaterials.WastedKey, ItemModelGenerators.TRIM_PREFIX_BOOTS, false);
 
 
         blockModels.createTrivialCube(ModBlocks.WastedSoilBlock.get());

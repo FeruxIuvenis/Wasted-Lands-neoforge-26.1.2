@@ -1,10 +1,12 @@
 package com.feruxiuvenis.wastedlands.tool;
 
 import com.feruxiuvenis.wastedlands.WastedLands;
+import com.feruxiuvenis.wastedlands.item.ModTags;
 import com.feruxiuvenis.wastedlands.item.ModToolTiers;
+import com.feruxiuvenis.wastedlands.tool.armor.ModMaterials;
+import com.feruxiuvenis.wastedlands.tool.combat.Sloseribrand;
 import com.feruxiuvenis.wastedlands.tool.passive.WastedShardDetector;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.ToolMaterial;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredItem;
@@ -36,6 +38,10 @@ public class ModTools {
             properties -> new Item(properties.spear(ToolMaterial.NETHERITE, 1.2F, 1.3F, 0.4F,
                     2F, 8.5F, 4.5F, 5.1F, 7.75F, 4.6F).fireResistant()));
 
+
+    public static final DeferredItem<Item> SloseriBrandSword = TOOLS.registerItem("sloseribrand_sword",
+            properties -> new Sloseribrand(properties.pickaxe(new ToolMaterial(ModTags.Blocks.IncorrectForWastedTool,
+                    1200, 12f, 3f, 22, ModTags.Items.WastedRepairable), 5f, -2f).fireResistant()));
 
 
 //    public static final DeferredItem<Item> WastedWand = TOOLS.registerItem("wasted_wand",

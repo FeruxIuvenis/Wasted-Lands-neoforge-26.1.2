@@ -1,8 +1,7 @@
 package com.feruxiuvenis.wastedlands.item;
 
 import com.feruxiuvenis.wastedlands.WastedLands;
-import com.feruxiuvenis.wastedlands.tool.armor.ModArmorMaterials;
-import com.feruxiuvenis.wastedlands.tool.passive.WastedShardDetector;
+import com.feruxiuvenis.wastedlands.tool.armor.ModMaterials;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.equipment.ArmorType;
 import net.neoforged.bus.api.IEventBus;
@@ -18,13 +17,13 @@ public class ModItems {
     public static final DeferredItem<Item> WastedOrb = ITEMS.registerSimpleItem("wasted_orb");
 
     public static final DeferredItem<Item> WastedHelmet = ITEMS.registerItem("wasted_helmet",
-            properties -> new Item(properties.humanoidArmor(ModArmorMaterials.WastedArmorMaterial, ArmorType.HELMET)));
+            properties -> new Item(properties.humanoidArmor(ModMaterials.WastedArmorMaterial, ArmorType.HELMET)));
     public static final DeferredItem<Item> WastedChestplate = ITEMS.registerItem("wasted_chestplate",
-            properties -> new Item(properties.humanoidArmor(ModArmorMaterials.WastedArmorMaterial, ArmorType.CHESTPLATE)));
+            properties -> new Item(properties.humanoidArmor(ModMaterials.WastedArmorMaterial, ArmorType.CHESTPLATE)));
     public static final DeferredItem<Item> WastedLeggings = ITEMS.registerItem("wasted_leggings",
-            properties -> new Item(properties.humanoidArmor(ModArmorMaterials.WastedArmorMaterial, ArmorType.LEGGINGS)));
+            properties -> new Item(properties.humanoidArmor(ModMaterials.WastedArmorMaterial, ArmorType.LEGGINGS)));
     public static final DeferredItem<Item> WastedBoots = ITEMS.registerItem("wasted_boots",
-            properties -> new Item(properties.humanoidArmor(ModArmorMaterials.WastedArmorMaterial, ArmorType.BOOTS)));
+            properties -> new Item(properties.humanoidArmor(ModMaterials.WastedArmorMaterial, ArmorType.BOOTS)));
 
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);

@@ -1,7 +1,7 @@
 package com.feruxiuvenis.wastedlands.datagen;
 
 import com.feruxiuvenis.wastedlands.WastedLands;
-import com.feruxiuvenis.wastedlands.tool.armor.ModArmorMaterials;
+import com.feruxiuvenis.wastedlands.tool.armor.ModMaterials;
 import net.minecraft.client.resources.model.EquipmentClientInfo;
 import net.minecraft.data.CachedOutput;
 import net.minecraft.data.DataProvider;
@@ -23,7 +23,7 @@ public class ModEquipmentAssetProvider implements DataProvider {
     }
 
     private static void bootstrap(BiConsumer<ResourceKey<EquipmentAsset>, EquipmentClientInfo> output) {
-        output.accept(ModArmorMaterials.WastedKey, EquipmentClientInfo.builder()
+        output.accept(ModMaterials.WastedKey, EquipmentClientInfo.builder()
                 .addHumanoidLayers(Identifier.fromNamespaceAndPath(WastedLands.MODID, "wasted"), false)
                 .build());
     }

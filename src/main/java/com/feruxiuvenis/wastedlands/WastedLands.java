@@ -4,6 +4,7 @@ import com.feruxiuvenis.wastedlands.biomes.ModBiomes;
 import com.feruxiuvenis.wastedlands.block.ModBlocks;
 import com.feruxiuvenis.wastedlands.creativetab.ModCreativeTab;
 import com.feruxiuvenis.wastedlands.effect.ModEffects;
+import com.feruxiuvenis.wastedlands.entity.ModEntities;
 import com.feruxiuvenis.wastedlands.item.ModItems;
 import com.feruxiuvenis.wastedlands.tool.ModTools;
 import org.slf4j.Logger;
@@ -36,6 +37,7 @@ public class WastedLands {
         ModTools.register(modEventBus);
         ModEffects.register(modEventBus);
         ModBiomes.register(MODID);
+        ModEntities.ENTITY_TYPES.register(modEventBus);
 
         NeoForge.EVENT_BUS.register(this);
         modEventBus.addListener(this::addCreative);

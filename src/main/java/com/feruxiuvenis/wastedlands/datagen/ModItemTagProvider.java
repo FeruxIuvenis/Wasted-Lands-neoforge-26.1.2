@@ -30,11 +30,12 @@ public class ModItemTagProvider extends ItemTagsProvider {
                 .add(ModItems.WastedShard.get());
 
         tag(ItemTags.SWORDS).add(ModTools.WastedSword.get());
-        tag(ItemTags.PICKAXES).add(ModTools.WastedPickaxe.get());
+        tag(ItemTags.PICKAXES).add(ModTools.WastedPickaxe.get()).add(ModTools.MalmsprengrPickaxe.get());
         tag(ItemTags.SHOVELS).add(ModTools.WastedShovel.get());
         tag(ItemTags.AXES).add(ModTools.WastedAxe.get());
         tag(ItemTags.HOES).add(ModTools.WastedHoe.get());
         tag(ItemTags.SPEARS).add(ModTools.WastedSpear.get());
+
 
         tag(ItemTags.HEAD_ARMOR).add(ModItems.WastedHelmet.get());
         tag(ItemTags.CHEST_ARMOR).add(ModItems.WastedChestplate.get());

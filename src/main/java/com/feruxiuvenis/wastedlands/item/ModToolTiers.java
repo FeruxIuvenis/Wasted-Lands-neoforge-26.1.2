@@ -3,6 +3,39 @@ package com.feruxiuvenis.wastedlands.item;
 import net.minecraft.world.item.ToolMaterial;
 
 public class ModToolTiers {
-    public static final ToolMaterial WastedTier = new ToolMaterial(ModTags.Blocks.IncorrectForWastedTool,
-            1200, 3f, 3f, 22, ModTags.Items.WastedRepairable);
+    public static final ToolMaterial WastedTier = new ToolMaterial(
+            ModTags.Blocks.IncorrectForWastedTool,
+            2000,
+            3f,
+            3f,
+            22,
+            ModTags.Items.WastedRepairable
+    );
+
+    public static final ToolMaterial MalmsprengrBrandTier = new ToolMaterial(
+            ModTags.Blocks.IncorrectForWastedTool,
+            2000,
+            18f,
+            6f,
+            22,
+            ModTags.Items.WastedRepairable
+    );
+
+    public static final ToolMaterial SloseriBrandTier = new ToolMaterial(
+            ModTags.Blocks.IncorrectForWastedTool,
+            2000,
+            12f,
+            3f,
+            22,
+            ModTags.Items.WastedRepairable
+    );
+
+    public static final ToolMaterial OathfangAxeTier = new ToolMaterial(
+            ModTags.Blocks.IncorrectForWastedTool,
+            2000,
+            9.0F,
+            3,
+            1,
+            ModTags.Items.WastedRepairable
+    );
 }

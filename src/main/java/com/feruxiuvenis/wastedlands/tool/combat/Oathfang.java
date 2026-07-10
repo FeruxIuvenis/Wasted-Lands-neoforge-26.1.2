@@ -1,7 +1,7 @@
 package com.feruxiuvenis.wastedlands.tool.combat;
 
 import com.feruxiuvenis.wastedlands.entity.ModEntities;
-import com.feruxiuvenis.wastedlands.entity.ThrowableAxeProjectile;
+import com.feruxiuvenis.wastedlands.entity.OathfangAxeProjectile;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.stats.Stats;
@@ -56,8 +56,8 @@ public class Oathfang extends AxeItem {
         }
 
         if (!level.isClientSide()) {
-            ThrowableAxeProjectile projectile = new ThrowableAxeProjectile(
-                    ModEntities.THROWABLE_AXE.get(), player, level, stack.copy());
+            OathfangAxeProjectile projectile = new OathfangAxeProjectile(
+                    ModEntities.OATHFANG_AXE_PROJECTILE.get(), player, level, stack.copy());
 
             Vec3 look = player.getLookAngle();
             projectile.shoot(look.x, look.y, look.z, 2.5F, 0.5F); // velocity, inaccuracy
@@ -71,7 +71,7 @@ public class Oathfang extends AxeItem {
         player.getCooldowns().addCooldown(this.getDefaultInstance(), 10); // small cooldown so it can't be spammed
 
         // Empty the hand now that the axe is in flight; it's returned to the
-        // player's inventory by ThrowableAxeProjectile#returnToOwner later.
+        // player's inventory by OathfangAxeProjectile#returnToOwner later.
         return InteractionResult.SUCCESS.heldItemTransformedTo(ItemStack.EMPTY);
     }
 }

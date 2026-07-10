@@ -2,7 +2,9 @@
   "required": true,
   "package": "com.feruxiuvenis.wastedlands.mixin",
   "compatibilityLevel": "JAVA_25",
-  "mixins": [],
+  "mixins": [
+    "UnbreakablePickaxeMixin"
+  ],
   "injectors": {
     "defaultRequire": 1
   },

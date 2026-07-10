@@ -13,8 +13,8 @@ public class ModEntityRenderers {
     public static void registerRenderers(EntityRenderersEvent.RegisterRenderers event) {
         // ThrownItemRenderer is the same class vanilla uses for snowballs/eggs/ender
         // pearls: it just draws the ItemStack returned by ItemSupplier#getItem() as a
-        // small floating icon following the entity. ThrowableAxeProjectile implements
+        // small floating icon following the entity. OathfangAxeProjectile implements
         // ItemSupplier, so this "just works" with zero extra rendering code.
-        event.registerEntityRenderer(ModEntities.THROWABLE_AXE.get(), ThrownItemRenderer::new);
+        event.registerEntityRenderer(ModEntities.OATHFANG_AXE_PROJECTILE.get(), ThrownItemRenderer::new);
     }
 }

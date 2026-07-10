@@ -26,6 +26,7 @@ public class ModMaterials {
             makeDefense(4, 7, 9, 4, 11), 16, SoundEvents.ARMOR_EQUIP_COPPER,
             4f, 0.1f, ModTags.Items.WastedRepairable, WastedKey);
 
+
     public static final ToolMaterial WastedToolMaterial = new ToolMaterial(
             ModTags.Blocks.IncorrectForWastedTool,
             500,

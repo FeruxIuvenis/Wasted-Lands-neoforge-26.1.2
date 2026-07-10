@@ -1,15 +1,15 @@
 package com.feruxiuvenis.wastedlands.tool;
 
 import com.feruxiuvenis.wastedlands.WastedLands;
-import com.feruxiuvenis.wastedlands.item.ModTags;
 import com.feruxiuvenis.wastedlands.item.ModToolTiers;
+import com.feruxiuvenis.wastedlands.tool.passive.Malmsprengr;
 import com.feruxiuvenis.wastedlands.tool.combat.Oathfang;
 import com.feruxiuvenis.wastedlands.tool.combat.Sloseribrand;
 import com.feruxiuvenis.wastedlands.tool.passive.WastedShardDetector;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.item.ToolMaterial;
 import net.neoforged.bus.api.IEventBus;
-import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
@@ -41,23 +41,15 @@ public class ModTools {
 
 
     public static final DeferredItem<Item> SloseriBrandSword = TOOLS.registerItem("sloseribrand_sword",
-            properties -> new Sloseribrand(properties.pickaxe(new ToolMaterial(ModTags.Blocks.IncorrectForWastedTool,
-                    1200, 12f, 3f, 22, ModTags.Items.WastedRepairable), 5f, -2f).fireResistant()));
-
-    public static final ToolMaterial THROWABLE_AXE_MATERIAL = new ToolMaterial(
-            ModTags.Blocks.IncorrectForWastedTool, // "cannot break" tag - use netherite tier or your own
-            1561,   // durability - netherite-ish
-            9.0F,   // mining speed
-            3,      // attack damage bonus
-            1,      // e
-            ModTags.Items.WastedRepairable // repair item tag, or make your own
-    );
+            properties -> new Sloseribrand(properties.pickaxe(ModToolTiers.SloseriBrandTier, 5f, -2f).fireResistant()));
 
     public static final DeferredItem<Oathfang> OathfangAxe =
             TOOLS.registerItem("oathfang_axe",
-                    properties -> new Oathfang(THROWABLE_AXE_MATERIAL, properties)
+                    properties -> new Oathfang(ModToolTiers.OathfangAxeTier, properties)
             );
 
+    public static final DeferredItem<Malmsprengr> MalmsprengrPickaxe = TOOLS.registerItem("malmsprengr_pickaxe",
+                    properties -> new Malmsprengr(properties.pickaxe(ModToolTiers.MalmsprengrBrandTier, 6f, -2f).fireResistant()));
 
 //    public static final DeferredItem<Item> WastedWand = TOOLS.registerItem("wasted_wand",
 //            properties -> new Item(properties.sword(ModToolTiers.WastedTier, 3f, -2.4f)));

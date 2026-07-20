@@ -12,10 +12,10 @@ public class ModToolTiers {
             ModTags.Items.WastedRepairable
     );
 
-    public static final ToolMaterial MalmsprengrBrandTier = new ToolMaterial(
+    public static final ToolMaterial MalmsprengrTier = new ToolMaterial(
             ModTags.Blocks.IncorrectForWastedTool,
             2000,
-            18f,
+            24f,
             6f,
             22,
             ModTags.Items.WastedRepairable
@@ -35,6 +35,15 @@ public class ModToolTiers {
             2000,
             9.0F,
             3,
+            1,
+            ModTags.Items.WastedRepairable
+    );
+
+    public static final ToolMaterial HreinbaniSpearTier = new ToolMaterial(
+            ModTags.Blocks.IncorrectForWastedTool,
+            2000,
+            9.0F,
+            9f,
             1,
             ModTags.Items.WastedRepairable
     );

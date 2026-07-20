@@ -24,7 +24,7 @@ public class UnbreakablePickaxeMixin {
         if (state.getDestroySpeed(level, pos) == -1.0F
                 && player.getMainHandItem().is(ModTools.MalmsprengrPickaxe.get())) {
             System.out.println("[wastedlands] mixin fired, side=" + (level.getClass().getSimpleName()));
-            float fakeHardness = 50.0F;
+            float fakeHardness = 5.0F;
             int divisor = 30; // our pickaxe always counts as "correct tool" for these blocks
             cir.setReturnValue(player.getDestroySpeed(state, pos) / fakeHardness / divisor);
         }

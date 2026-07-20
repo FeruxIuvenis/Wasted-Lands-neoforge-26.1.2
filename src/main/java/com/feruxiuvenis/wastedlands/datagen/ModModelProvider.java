@@ -45,6 +45,7 @@ public class ModModelProvider extends ModelProvider {
         itemModels.generateFlatItem(ModTools.SloseriBrandSword.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
         itemModels.generateFlatItem(ModTools.OathfangAxe.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
         itemModels.generateFlatItem(ModTools.MalmsprengrPickaxe.get(), ModelTemplates.FLAT_HANDHELD_ITEM);
+        itemModels.generateSpear(ModTools.HreinbaniSpear.get());
 
         itemModels.generateTrimmableItem(ModItems.WastedHelmet.get(), ModMaterials.WastedKey, ItemModelGenerators.TRIM_PREFIX_HELMET, false);
         itemModels.generateTrimmableItem(ModItems.WastedChestplate.get(), ModMaterials.WastedKey, ItemModelGenerators.TRIM_PREFIX_CHESTPLATE, false);

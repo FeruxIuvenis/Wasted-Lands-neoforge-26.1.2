@@ -2,12 +2,12 @@ package com.feruxiuvenis.wastedlands.tool;
 
 import com.feruxiuvenis.wastedlands.WastedLands;
 import com.feruxiuvenis.wastedlands.item.ModToolTiers;
+import com.feruxiuvenis.wastedlands.tool.combat.Hreinbani;
 import com.feruxiuvenis.wastedlands.tool.passive.Malmsprengr;
 import com.feruxiuvenis.wastedlands.tool.combat.Oathfang;
 import com.feruxiuvenis.wastedlands.tool.combat.Sloseribrand;
 import com.feruxiuvenis.wastedlands.tool.passive.WastedShardDetector;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.item.Items;
 import net.minecraft.world.item.ToolMaterial;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredItem;
@@ -43,13 +43,14 @@ public class ModTools {
     public static final DeferredItem<Item> SloseriBrandSword = TOOLS.registerItem("sloseribrand_sword",
             properties -> new Sloseribrand(properties.pickaxe(ModToolTiers.SloseriBrandTier, 5f, -2f).fireResistant()));
 
-    public static final DeferredItem<Oathfang> OathfangAxe =
-            TOOLS.registerItem("oathfang_axe",
-                    properties -> new Oathfang(ModToolTiers.OathfangAxeTier, properties)
-            );
+    public static final DeferredItem<Oathfang> OathfangAxe = TOOLS.registerItem("oathfang_axe",
+                    properties -> new Oathfang(ModToolTiers.OathfangAxeTier, properties));
 
     public static final DeferredItem<Malmsprengr> MalmsprengrPickaxe = TOOLS.registerItem("malmsprengr_pickaxe",
-                    properties -> new Malmsprengr(properties.pickaxe(ModToolTiers.MalmsprengrBrandTier, 6f, -2f).fireResistant()));
+                    properties -> new Malmsprengr(properties.pickaxe(ModToolTiers.MalmsprengrTier, 3f, -2f).fireResistant()));
+
+    public static final DeferredItem<Hreinbani> HreinbaniSpear = TOOLS.registerItem("hreinbani_spear",
+            properties -> new Hreinbani(ModToolTiers.HreinbaniSpearTier, properties));
 
 //    public static final DeferredItem<Item> WastedWand = TOOLS.registerItem("wasted_wand",
 //            properties -> new Item(properties.sword(ModToolTiers.WastedTier, 3f, -2.4f)));

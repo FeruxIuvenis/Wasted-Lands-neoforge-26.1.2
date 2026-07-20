@@ -1,12 +1,15 @@
 package com.feruxiuvenis.wastedlands;
 
+import com.feruxiuvenis.wastedlands.ui.spear.ModSpearBar;
 import net.minecraft.client.Minecraft;
+import net.minecraft.resources.Identifier;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
+import net.neoforged.neoforge.client.event.RegisterGuiLayersEvent;
 import net.neoforged.neoforge.client.gui.ConfigurationScreen;
 import net.neoforged.neoforge.client.gui.IConfigScreenFactory;
 
@@ -27,5 +30,13 @@ public class WastedLandsClient {
         // Some client setup code
         WastedLands.LOGGER.info("HELLO FROM CLIENT SETUP");
         WastedLands.LOGGER.info("MINECRAFT NAME >> {}", Minecraft.getInstance().getUser().getName());
+    }
+
+    @SubscribeEvent
+    static void onRegisterGuiLayers(RegisterGuiLayersEvent event) {
+        event.registerAboveAll(
+                Identifier.fromNamespaceAndPath(WastedLands.MODID, "spear_charge_bar"),
+                new ModSpearBar()
+        );
     }
 }

@@ -6,6 +6,8 @@ import com.feruxiuvenis.wastedlands.tool.ModTools;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.tags.BlockTags;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
 import net.neoforged.fml.event.IModBusEvent;
 import net.neoforged.neoforge.common.data.BlockTagsProvider;
 
@@ -28,7 +30,12 @@ public class ModBlockTagProvider extends BlockTagsProvider {
                 .add(ModBlocks.WastedPressurePlate.get())
                 .add(ModBlocks.WastedWall.get())
                 .add(ModBlocks.WastedTrapdoor.get())
-                .add(ModBlocks.WastedDoor.get());
+                .add(ModBlocks.WastedDoor.get())
+                .add(Blocks.BEDROCK)
+                .add(Blocks.BARRIER)
+                .add(Blocks.END_PORTAL_FRAME)
+                .add(Blocks.TRIAL_SPAWNER)
+                .add(Blocks.TRAPPED_CHEST);
 
 
         tag(BlockTags.NEEDS_DIAMOND_TOOL)

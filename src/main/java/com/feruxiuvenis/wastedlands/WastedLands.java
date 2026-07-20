@@ -5,8 +5,10 @@ import com.feruxiuvenis.wastedlands.block.ModBlocks;
 import com.feruxiuvenis.wastedlands.creativetab.ModCreativeTab;
 import com.feruxiuvenis.wastedlands.effect.ModEffects;
 import com.feruxiuvenis.wastedlands.entity.ModEntities;
+import com.feruxiuvenis.wastedlands.item.ModAttachments;
 import com.feruxiuvenis.wastedlands.item.ModItems;
 import com.feruxiuvenis.wastedlands.tool.ModTools;
+import com.feruxiuvenis.wastedlands.tool.combat.SpearDashHandler;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -31,6 +33,8 @@ public class WastedLands {
         // Register the commonSetup method for mod loading
         modEventBus.addListener(this::commonSetup);
 
+        ModAttachments.ATTACHMENT_TYPES.register(modEventBus);
+
         ModItems.register(modEventBus);
         ModBlocks.register(modEventBus);
         ModCreativeTab.register(modEventBus);
@@ -38,6 +42,8 @@ public class WastedLands {
         ModEffects.register(modEventBus);
         ModBiomes.register(MODID);
         ModEntities.ENTITY_TYPES.register(modEventBus);
+
+        NeoForge.EVENT_BUS.register(SpearDashHandler.class);
 
         NeoForge.EVENT_BUS.register(this);
         modEventBus.addListener(this::addCreative);

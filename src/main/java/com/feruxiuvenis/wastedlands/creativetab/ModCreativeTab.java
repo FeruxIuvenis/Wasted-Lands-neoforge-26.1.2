@@ -42,6 +42,7 @@ public class ModCreativeTab {
                         output.accept(ModTools.SloseriBrandSword);
                         output.accept(ModTools.MalmsprengrPickaxe);
                         output.accept(ModTools.OathfangAxe);
+                        output.accept(ModTools.HreinbaniSpear);
 
 
                         output.accept(ModItems.WastedHelmet);

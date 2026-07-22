@@ -1,6 +1,8 @@
 {
   "values": [
     "minecraft:zombie",
-    "minecraft:skeleton"
+    "minecraft:skeleton",
+    "minecraft:giant",
+    "minecraft:iron_golem"
   ]
 }

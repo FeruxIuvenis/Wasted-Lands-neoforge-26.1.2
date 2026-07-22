@@ -1,6 +1,6 @@
 package com.feruxiuvenis.wastedlands;
 
-import com.feruxiuvenis.wastedlands.ui.spear.ModSpearBar;
+//import com.feruxiuvenis.wastedlands.ui.spear.ModSpearBar;
 import net.minecraft.client.Minecraft;
 import net.minecraft.resources.Identifier;
 import net.neoforged.api.distmarker.Dist;
@@ -34,9 +34,9 @@ public class WastedLandsClient {
 
     @SubscribeEvent
     static void onRegisterGuiLayers(RegisterGuiLayersEvent event) {
-        event.registerAboveAll(
-                Identifier.fromNamespaceAndPath(WastedLands.MODID, "spear_charge_bar"),
-                new ModSpearBar()
-        );
+//        event.registerAboveAll(
+//                Identifier.fromNamespaceAndPath(WastedLands.MODID, "spear_charge_bar"),
+//                new ModSpearBar()
+//        );
     }
 }

@@ -1,5 +1,6 @@
 package com.feruxiuvenis.wastedlands.tool.combat;
 
+import com.feruxiuvenis.wastedlands.WastedLands;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.damagesource.DamageSource;
@@ -9,7 +10,7 @@ import net.minecraft.world.item.ToolMaterial;
 public class Hreinbani extends ModSpear {
 
     private static final float WASTED_DAMAGE = 40.0f;          // 20 hearts
-    private static final float HEAL_PER_SECOND_CHARGED = 3.0f; // 1.5 hearts per full second
+    private static final float HEAL_PER_SECOND_CHARGED = 4.0f; // 2 hearts per full second
 
     private final ToolMaterial toolMaterial;
 
@@ -20,22 +21,51 @@ public class Hreinbani extends ModSpear {
 
     @Override
     public void onPierceEntity(ServerPlayer player, LivingEntity target, float chargeRatio) {
-        if (!checkEntityType(target)) {
+        boolean isWasted = checkEntityType(target);
+
+        if (!isWasted) {
             super.onPierceEntity(player, target, chargeRatio);
             return;
         }
 
         DamageSource source = player.damageSources().playerAttack(player);
-
-        // Cast player.level() to ServerLevel
         ServerLevel serverLevel = (ServerLevel) player.level();
         boolean dealt = target.hurtServer(serverLevel, source, WASTED_DAMAGE);
 
         knockAlongDash(player, target, chargeRatio);
 
+        float secondsCharged = chargeRatio * (MAX_CHARGE_TICKS / 20.0f);
+        float healAmount = secondsCharged * HEAL_PER_SECOND_CHARGED;
+
+        WastedLands.LOGGER.info(
+                "Hreinbani hit {} | isWasted={} | dealt={} | chargeRatio={} | healAmount={}",
+                target.getType(), isWasted, dealt, chargeRatio, healAmount
+        );
+
         if (dealt) {
-            float secondsCharged = chargeRatio * (MAX_CHARGE_TICKS / 20.0f);
-            player.heal(secondsCharged * HEAL_PER_SECOND_CHARGED);
+            applyHealWithOverflowAbsorption(player, healAmount);
+        }
+    }
+
+    /**
+     * Heals normally up to max health. Anything past that - full HP already,
+     * or the heal amount exceeding missing health - becomes Absorption instead
+     * of being thrown away.
+     */
+    private static void applyHealWithOverflowAbsorption(ServerPlayer player, float healAmount) {
+        if (healAmount <= 0.0f) {
+            return;
+        }
+
+        float missingHealth = Math.max(0.0f, player.getMaxHealth() - player.getHealth());
+        float actualHeal = Math.min(healAmount, missingHealth);
+        float overflow = healAmount - actualHeal;
+
+        if (actualHeal > 0.0f) {
+            player.heal(actualHeal);
+        }
+        if (overflow > 0.0f) {
+            player.setAbsorptionAmount(player.getAbsorptionAmount() + overflow);
         }
     }
 }

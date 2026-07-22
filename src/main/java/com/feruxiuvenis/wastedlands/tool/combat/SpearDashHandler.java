@@ -13,7 +13,6 @@ import net.neoforged.neoforge.event.tick.PlayerTickEvent;
 
 public final class SpearDashHandler {
 
-    /** Blocks moved per tick while dashing (~40 blocks/sec). Tune to taste. */
     private static final double STEP_PER_TICK = 2.0;
 
     private SpearDashHandler() {}
@@ -50,7 +49,6 @@ public final class SpearDashHandler {
 
         dash.remainingDistance -= step;
         if (player.horizontalCollision) {
-            // Ran into a wall - stop instead of grinding against it.
             endDash(dash);
         }
     }

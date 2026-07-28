@@ -1,5 +1,6 @@
 package com.feruxiuvenis.wastedlands.tool.combat;
 
+import com.feruxiuvenis.wastedlands.WastedLands;
 import com.feruxiuvenis.wastedlands.item.ModAttachments;
 import com.feruxiuvenis.wastedlands.item.ModTags;
 import net.minecraft.server.level.ServerPlayer;
@@ -17,7 +18,7 @@ import net.minecraft.world.level.Level;
 
 public class ModSpear extends Item {
 
-    public static final int MAX_CHARGE_TICKS = 40;
+    public static final int MAX_CHARGE_TICKS = 60;
     public static final double MAX_LAUNCH_DISTANCE = 16.0;
     public static final int MIN_CHARGE_TICKS = 5;
 
@@ -81,6 +82,8 @@ public class ModSpear extends Item {
         DamageSource source = player.damageSources().playerAttack(player);
         target.hurt(source, damage);
         knockAlongDash(player, target, chargeRatio);
+
+        WastedLands.LOGGER.info("ModSpear.java > onPierceEntity");
     }
 
     protected void knockAlongDash(ServerPlayer player, LivingEntity target, float chargeRatio) {

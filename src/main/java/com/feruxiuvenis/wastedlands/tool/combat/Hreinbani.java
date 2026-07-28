@@ -9,8 +9,8 @@ import net.minecraft.world.item.ToolMaterial;
 
 public class Hreinbani extends ModSpear {
 
-    private static final float WASTED_DAMAGE = 40.0f;          // 20 hearts
-    private static final float HEAL_PER_SECOND_CHARGED = 4.0f; // 2 hearts per full second
+    private static final float WASTED_DAMAGE = 40.0f;
+    private static final float HEAL_PER_SECOND_CHARGED = 4.0f;
 
     private final ToolMaterial toolMaterial;
 
@@ -23,8 +23,9 @@ public class Hreinbani extends ModSpear {
     public void onPierceEntity(ServerPlayer player, LivingEntity target, float chargeRatio) {
         boolean isWasted = checkEntityType(target);
 
-        if (!isWasted) {
+        if (isWasted) {
             super.onPierceEntity(player, target, chargeRatio);
+            WastedLands.LOGGER.info("isWasted on Hreinbani.java > onPierceEntity returns false");
             return;
         }
 
@@ -47,11 +48,7 @@ public class Hreinbani extends ModSpear {
         }
     }
 
-    /**
-     * Heals normally up to max health. Anything past that - full HP already,
-     * or the heal amount exceeding missing health - becomes Absorption instead
-     * of being thrown away.
-     */
+    // ABSORPTION DOESN'T WORK IDK WHY
     private static void applyHealWithOverflowAbsorption(ServerPlayer player, float healAmount) {
         if (healAmount <= 0.0f) {
             return;
@@ -65,6 +62,9 @@ public class Hreinbani extends ModSpear {
             player.heal(actualHeal);
         }
         if (overflow > 0.0f) {
+            player.setAbsorptionAmount(player.getAbsorptionAmount() + overflow);
+        }
+        if(player.getMaxHealth() == player.getHealth()) {
             player.setAbsorptionAmount(player.getAbsorptionAmount() + overflow);
         }
     }

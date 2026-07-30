@@ -33,7 +33,7 @@ public class Hreinbani extends ModSpear {
         ServerLevel serverLevel = (ServerLevel) player.level();
         boolean dealt = target.hurtServer(serverLevel, source, WASTED_DAMAGE);
 
-        knockAlongDash(player, target, chargeRatio);
+        knockAlongDash(player, target, chargeRatio, source);
 
         float secondsCharged = chargeRatio * (MAX_CHARGE_TICKS / 20.0f);
         float healAmount = secondsCharged * HEAL_PER_SECOND_CHARGED;

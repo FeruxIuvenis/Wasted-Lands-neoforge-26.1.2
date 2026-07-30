@@ -3,7 +3,10 @@ package com.feruxiuvenis.wastedlands.block;
 import com.feruxiuvenis.wastedlands.WastedLands;
 import com.feruxiuvenis.wastedlands.block.custom.SlowingBlock;
 import com.feruxiuvenis.wastedlands.item.ModItems;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.BlockItem;
+import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.BlockSetType;
@@ -65,9 +68,6 @@ public class ModBlocks {
             properties -> new SlabBlock(properties.strength(2f)
                     .requiresCorrectToolForDrops().sound(SoundType.NETHER_BRICKS)));
 
-
-
-
     private static <T extends Block> DeferredBlock<T> registerBlock(String name, Function<BlockBehaviour.Properties, T> function) {
         DeferredBlock<T> toReturn = BLOCKS.registerBlock(name, function);
         registerBlockItem(name, toReturn);
@@ -76,6 +76,10 @@ public class ModBlocks {
 
     private static <T extends Block> void registerBlockItem(String name, DeferredBlock<T> block) {
         ModItems.ITEMS.registerItem(name, properties -> new BlockItem(block.get(), properties.useBlockDescriptionPrefix()));
+    }
+
+    public static ResourceKey<Block> getBlockRK(Block block) {
+        return BuiltInRegistries.BLOCK.getResourceKey(block).get();
     }
 
     public static void register(IEventBus eventBus) {

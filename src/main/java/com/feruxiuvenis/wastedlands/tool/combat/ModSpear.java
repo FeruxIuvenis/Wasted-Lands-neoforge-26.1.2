@@ -15,6 +15,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.ItemUseAnimation;
 import net.minecraft.world.level.Level;
+import org.jspecify.annotations.NonNull;
 
 public class ModSpear extends Item {
 
@@ -81,14 +82,16 @@ public class ModSpear extends Item {
         float damage = Mth.lerp(chargeRatio, 4.0f, 12.0f); // 2-6 hearts, tune freely
         DamageSource source = player.damageSources().playerAttack(player);
         target.hurt(source, damage);
-        knockAlongDash(player, target, chargeRatio);
+        knockAlongDash(player, target, chargeRatio, source);
 
         WastedLands.LOGGER.info("ModSpear.java > onPierceEntity");
     }
 
-    protected void knockAlongDash(ServerPlayer player, LivingEntity target, float chargeRatio) {
+    protected void knockAlongDash(ServerPlayer player, LivingEntity target, float chargeRatio, DamageSource source) {
         target.knockback(0.4 + 0.6 * chargeRatio,
                 target.getX() - player.getX(),
-                target.getZ() - player.getZ());
+                target.getZ() - player.getZ(),
+                source,
+                0.0f);
     }
 }

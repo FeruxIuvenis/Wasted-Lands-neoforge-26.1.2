@@ -7,6 +7,8 @@ import com.feruxiuvenis.wastedlands.tool.passive.Malmsprengr;
 import com.feruxiuvenis.wastedlands.tool.combat.Oathfang;
 import com.feruxiuvenis.wastedlands.tool.combat.Sloseribrand;
 import com.feruxiuvenis.wastedlands.tool.passive.WastedShardDetector;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ToolMaterial;
 import net.neoforged.bus.api.IEventBus;
@@ -55,6 +57,9 @@ public class ModTools {
 //    public static final DeferredItem<Item> WastedWand = TOOLS.registerItem("wasted_wand",
 //            properties -> new Item(properties.sword(ModToolTiers.WastedTier, 3f, -2.4f)));
 
+    public static ResourceKey<Item> getToolRK(Item item) {
+        return BuiltInRegistries.ITEM.getResourceKey(item).get();
+    }
 
     public static void register(IEventBus eventBus) {
         TOOLS.register(eventBus);

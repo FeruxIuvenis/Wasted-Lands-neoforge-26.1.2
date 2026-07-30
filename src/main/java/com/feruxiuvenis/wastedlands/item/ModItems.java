@@ -2,6 +2,8 @@ package com.feruxiuvenis.wastedlands.item;
 
 import com.feruxiuvenis.wastedlands.WastedLands;
 import com.feruxiuvenis.wastedlands.tool.armor.ModMaterials;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.equipment.ArmorType;
 import net.neoforged.bus.api.IEventBus;
@@ -24,6 +26,10 @@ public class ModItems {
             properties -> new Item(properties.humanoidArmor(ModMaterials.WastedArmorMaterial, ArmorType.LEGGINGS)));
     public static final DeferredItem<Item> WastedBoots = ITEMS.registerItem("wasted_boots",
             properties -> new Item(properties.humanoidArmor(ModMaterials.WastedArmorMaterial, ArmorType.BOOTS)));
+
+    public static ResourceKey<Item> getItemRK(Item item) {
+        return BuiltInRegistries.ITEM.getResourceKey(item).get();
+    }
 
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);

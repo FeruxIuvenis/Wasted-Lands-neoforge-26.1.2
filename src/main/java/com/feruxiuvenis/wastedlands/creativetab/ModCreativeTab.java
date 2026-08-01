@@ -30,6 +30,7 @@ public class ModCreativeTab {
                         output.accept(ModItems.WastedCrystal);
                         output.accept(ModItems.WastedOrb);
 
+
                         output.accept(ModTools.WastedShardDetector);
 
                         output.accept(ModTools.WastedSword);
@@ -37,18 +38,18 @@ public class ModCreativeTab {
                         output.accept(ModTools.WastedPickaxe);
                         output.accept(ModTools.WastedShovel);
                         output.accept(ModTools.WastedHoe);
-//                        output.accept(ModTools.WastedSpear);
 
                         output.accept(ModTools.SloseriBrandSword);
                         output.accept(ModTools.MalmsprengrPickaxe);
                         output.accept(ModTools.OathfangAxe);
                         output.accept(ModTools.HreinbaniSpear);
-
+                        output.accept(ModTools.SvikbaniSpear);
 
                         output.accept(ModItems.WastedHelmet);
                         output.accept(ModItems.WastedChestplate);
                         output.accept(ModItems.WastedLeggings);
                         output.accept(ModItems.WastedBoots);
+
 
                         output.accept(ModBlocks.WastedBrickBlock);
                         output.accept(ModBlocks.WastedSoilBlock);

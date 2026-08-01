@@ -25,7 +25,6 @@ public class Hreinbani extends ModSpear {
 
         if (isWasted) {
             super.onPierceEntity(player, target, chargeRatio);
-            WastedLands.LOGGER.info("isWasted on Hreinbani.java > onPierceEntity returns false");
             return;
         }
 

@@ -43,7 +43,6 @@ public class ModItemTagProvider extends ItemTagsProvider {
         tag(ItemTags.HOES).add(getRK(ModTools.WastedHoe.get()));
         tag(ItemTags.SPEARS).add(getRK(ModTools.WastedSpear.get()));
 
-
         tag(ItemTags.HEAD_ARMOR).add(getRK(ModItems.WastedHelmet.get()));
         tag(ItemTags.CHEST_ARMOR).add(getRK(ModItems.WastedChestplate.get()));
         tag(ItemTags.LEG_ARMOR).add(getRK(ModItems.WastedLeggings.get()));

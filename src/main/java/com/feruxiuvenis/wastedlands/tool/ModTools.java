@@ -54,12 +54,11 @@ public class ModTools {
     public static final DeferredItem<Svikbani> SvikbaniSpear = TOOLS.registerItem("svikbani_spear",
             properties -> new Svikbani(ModToolTiers.HreinbaniSpearTier, properties));
 
-    public static final DeferredItem<ObryianAegis> ObryianAegisShield = TOOLS.registerItem("obryianageis_shield",
+    public static final DeferredItem<ObryianAegis> ObryianAegisShield = TOOLS.registerItem("obryianaegis_shield",
             properties -> new ObryianAegis(properties));
 
-
-//    public static final DeferredItem<Item> WastedWand = TOOLS.registerItem("wasted_wand",
-//            properties -> new Item(properties.sword(ModToolTiers.WastedTier, 3f, -2.4f)));
+//    public static final DeferredItem<Tabescence> TabescenceWand = TOOLS.registerItem("tabescene_wand",
+//            properties -> new Tabescence(properties));
 
     public static ResourceKey<Item> getToolRK(Item item) {
         return BuiltInRegistries.ITEM.getResourceKey(item).get();

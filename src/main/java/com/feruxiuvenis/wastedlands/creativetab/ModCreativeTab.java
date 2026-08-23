@@ -45,6 +45,7 @@ public class ModCreativeTab {
                         output.accept(ModTools.HreinbaniSpear);
                         output.accept(ModTools.SvikbaniSpear);
                         output.accept(ModTools.ObryianAegisShield);
+//                        output.accept(ModTools.TabescenceWand);
 
                         output.accept(ModItems.WastedHelmet);
                         output.accept(ModItems.WastedChestplate);

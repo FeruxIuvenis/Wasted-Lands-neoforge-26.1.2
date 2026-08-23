@@ -24,7 +24,7 @@ public class ModToolTiers {
     public static final ToolMaterial SloseriBrandTier = new ToolMaterial(
             ModTags.Blocks.IncorrectForWastedTool,
             2000,
-            12f,
+            8f,
             3f,
             22,
             ModTags.Items.WastedRepairable
